@@ -10,5 +10,3 @@ btn.addEventListener('click', () => {
             img.src = data[randomNumber].example.url
         }).catch(err => console.log(err))
 })
-
-// https://api.memegen.link/templates
